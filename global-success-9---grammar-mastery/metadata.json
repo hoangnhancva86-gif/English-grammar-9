@@ -1,0 +1,7 @@
+{
+  "name": "Global Success 9 - Grammar Mastery",
+  "description": "Hệ thống học ngữ pháp tiếng Anh lớp 9 chuyên sâu theo chương trình Global Success với sự hỗ trợ của AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
